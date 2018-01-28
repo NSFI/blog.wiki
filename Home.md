@@ -1,1 +1,3 @@
-Welcome to the blog wiki!
+# 关于wiki
+blog用于发表比较成系统的文章
+wiki用于记录比较零碎的知识点
